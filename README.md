@@ -155,6 +155,9 @@ AI output can't be checked with a simple pass/fail test: the same input can give
 - **[How do you test an AI system when the output isn't deterministic?](https://chainofthought.show/ai-decoded/how-to-test-an-ai-system/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — AI, decoded
   The plain-English version: test properties instead of exact answers, and rerun the suite on every change.
 
+- **[Test what an LLM extracts when a field disappears](https://gist.github.com/hculap/53b660e78ab88da9ee1ea94fa0ddaf07)** — Szymon Paluch (Python)
+  Remove a line from a sample invoice and see why a made-up purchase order number passes a format check. Then run a test that catches it.
+
 ### Podcast episodes
 
 - **[Practical Lessons for GenAI Evals](https://chainofthought.show/podcast/5-practical-lessons-for-genai-evals-chip-huyen-and-vivienne-zhang/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Chip Huyen & Vivienne Zhang. What a hallucination is, when it matters, and how to evaluate for it.
