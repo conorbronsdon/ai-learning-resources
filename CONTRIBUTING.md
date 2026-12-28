@@ -1,0 +1,42 @@
+# Contributing
+
+Suggestions are welcome from anyone, including the people who made the resource.
+
+## What a listing needs
+
+1. **A working link** to the resource itself, not to a page that lists it. Leave out affiliate and referral links.
+2. **A clear fit with one stage of the path.** Ask what someone at that stage is trying to learn, and whether this teaches it.
+3. **A plain one-line description** of what they'll learn. If it costs money, say so.
+4. **Your connection to it.** "I wrote it", "I work there" and "none" are all fine answers. We ask so readers and reviewers know who is recommending what.
+
+The path is in English, so please link an English version if the resource has more than one.
+
+## What doesn't belong
+
+- Pages that mainly sell a product or service
+- Prompt packs and templates for one narrow task, with no lesson that carries over to other work
+- Resources with no English version
+- Tools, skills and MCP servers, which go in [AI Tools for Creators](https://github.com/conorbronsdon/ai-tools-for-creators)
+
+A listing can be edited for length, moved to a better stage, or removed if its link dies or its description stops being true.
+
+## How to submit
+
+**Open an issue.** The [resource suggestion form](https://github.com/conorbronsdon/ai-learning-resources/issues/new?template=suggest-a-resource.yml) asks for the four things above. One resource per issue.
+
+**Or open a PR.** Add the entry to the right stage in `README.md`:
+
+```markdown
+- **[Title](https://example.com/guide)** — Author
+  One line on what someone will learn from it.
+```
+
+Put it under "Start here" only if most people at that stage should read it first. Otherwise use "Go deeper" or the closest topic heading.
+
+A small check runs on PRs. It reads the entry format and looks for dead links among the lines you added. To run the format part yourself: `python scripts/check_list.py`.
+
+Fixes to existing entries, such as a dead link or an outdated description, are just as welcome.
+
+## The ✅ mark
+
+✅ means the maintainer has read, watched or worked through the resource and recommends it. Only the maintainer adds it, so please leave it out of your entry. You don't need it to be listed.

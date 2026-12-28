@@ -2,7 +2,7 @@
 
 # AI Learning Resources
 
-A curated learning path from zero to building your own AI-powered workflows, apps, and agents.
+A community learning path from zero to building your own AI-powered workflows, apps, and agents.
 
 [![GitHub stars](https://img.shields.io/github/stars/conorbronsdon/ai-learning-resources?style=social)](https://github.com/conorbronsdon/ai-learning-resources/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
@@ -14,7 +14,11 @@ A curated learning path from zero to building your own AI-powered workflows, app
 ---
 
 
-This isn't a dump of links. It's a path. Start at Stage 1 and work forward, or jump to wherever you are.
+Start at Stage 1 and work forward, or jump to wherever you are.
+
+Anyone can add to the path, including the people who make the resources. [Suggest a resource](https://github.com/conorbronsdon/ai-learning-resources/issues/new?template=suggest-a-resource.yml) or open a PR. [CONTRIBUTING.md](CONTRIBUTING.md) lists the four things a submission needs.
+
+✅ = tested: the maintainer has read, watched or worked through it and recommends it. No mark means that hasn't been confirmed, not that something is wrong with the resource. Chain of Thought links are the maintainer's own podcast and newsletter.
 
 Want the plain-English version first? [AI, decoded](https://chainofthought.show/ai-decoded/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources) on chainofthought.show has short explainers for the same ground, each drawn from a Chain of Thought conversation.
 
@@ -37,7 +41,7 @@ Want the plain-English version first? [AI, decoded](https://chainofthought.show/
 
 ## Prefer a structured course?
 
-If you'd rather follow a full curriculum than pick through curated links, start with one of these:
+If you'd rather follow a full curriculum than work through the stages, start with one of these:
 
 | Course | Provider | Format | Level |
 |--------|----------|--------|-------|
@@ -228,7 +232,7 @@ Once you have Claude Code installed, try these as starter projects. Don't have a
 ### Skills & Tools
 
 - **[agentskills.io](https://agentskills.io)** — Portable skill format that works across 40+ AI coding tools.
-- **[AI Tools for Creators](https://github.com/conorbronsdon/ai-tools-for-creators)** — Curated collection of production-tested skills and MCP servers for content creators and knowledge workers.
+- **[AI Tools for Creators](https://github.com/conorbronsdon/ai-tools-for-creators)** — Community list of skills, MCP servers and creative tools for content creators and knowledge workers.
 
 ### Podcast episodes
 
@@ -282,7 +286,12 @@ Subscribe to the [Chain of Thought newsletter](https://newsletter.chainofthought
 
 ## Contributing
 
-PRs welcome. To suggest a resource, open an issue or submit a PR — include a sentence on why it's valuable and where it fits in the learning path. Quality bar: you've used it and it actually helped.
+Know something that would help someone at one of these stages? Send it in:
+
+1. [Fill in the suggestion form](https://github.com/conorbronsdon/ai-learning-resources/issues/new?template=suggest-a-resource.yml)
+2. Or open a PR that adds one entry to the right stage
+
+A submission needs a working link, a clear fit with one stage, a plain one-line description, and a note on your connection to the resource. The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
