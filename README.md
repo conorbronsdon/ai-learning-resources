@@ -22,8 +22,6 @@ Anyone can add to the path, including the people who make the resources. [Sugges
 
 Want the plain-English version first? [AI, decoded](https://chainofthought.show/ai-decoded/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources) on chainofthought.show has short explainers for the same ground, each drawn from a Chain of Thought conversation.
 
-*Last updated: October 2026*
-
 ## Contents
 
 - [Prerequisites](#prerequisites)
@@ -123,6 +121,9 @@ Don't overthink the choice. Pick one and start using it daily. You'll develop pr
 
 - **Prompt engineering references** — Useful as reference material, but don't over-invest here. Modern tools handle most prompting complexity for you. If you want to go deep: [Anthropic's guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), [Anthropic's interactive tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) (free, hands-on), or [DAIR.AI's Prompt Engineering Guide](https://www.promptingguide.ai/) (comprehensive reference).
   *Video alternative: [Prompt Engineering Tutorial](https://www.youtube.com/watch?v=_ZvnD73m40o) (freeCodeCamp, ~1 hr)*
+
+- **[Christmas Family Photo Prompts](https://nanoprompts.org/use-cases/portrait-artistic-photography/christmas-family-photo-prompts)** — NanoPrompts
+  A worked example of briefing an image tool: set the people, positions, crop and light, check the result, then change one thing at a time. The theme is seasonal, but the method works for other pictures.
 
 ### Know the limits
 
