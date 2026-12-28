@@ -31,7 +31,13 @@ A listing can be edited for length, moved to a better stage, or removed if its l
   One line on what someone will learn from it.
 ```
 
-Put it under "Start here" only if most people at that stage should read it first. Otherwise use "Go deeper" or the closest topic heading.
+A full course goes in the "Prefer a structured course?" table instead:
+
+```markdown
+| [Course name](https://example.com/course) | Provider | Format, and price if it isn't free | Level |
+```
+
+For a stage entry, put it under "Start here" only if most people at that stage should read it first. Otherwise use "Go deeper" or the closest topic heading.
 
 Fixes to existing entries, such as a dead link or an outdated description, are just as welcome.
 
