@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Social preview</title>
+<!-- Higgsfield, model auto (nano_banana_3). Prompt:
+Wide landscape artwork for a software project's link card.
+Subject: a single hillside footpath climbing from a dark valley to a small workshop with a glowing open door at the top; exactly five stone trail cairns, each with a lit lantern on it, stand at five bends of the path, evenly spaced from bottom to top.
+Medium: hand-carved linocut print, visible gouge marks, two-block color registration, bold flat shapes.
+Composition: the path, cairns and workshop fill the right half; the left half is calm dark night sky and plain dark hillside for text added later.
+Palette: deep blue-black, warm orange, pale cream.
+No people. No text, letters, numbers, logos, watermarks, signposts or interface elements.
+Cropped to remove the paper border. -->
+<!-- Render with card.py from https://github.com/conorbronsdon/agent-skills/tree/main/social-preview -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:640px;overflow:hidden}
+:root{--sans:Inter,"Segoe UI","Helvetica Neue",Arial,sans-serif;--mono:"JetBrains Mono",Consolas,Menlo,"DejaVu Sans Mono",monospace}
+.copy{display:flex;flex-direction:column}
+h1{font:700 60px/1.05 var(--mono);letter-spacing:-2px}
+.headline{font-size:39px;line-height:1.22;font-weight:600;margin-top:30px}
+.support{font-size:25px;line-height:1.4;color:var(--muted);margin-top:22px}
+.foot{margin-top:auto;font-size:21px;color:var(--muted)}
+body{color:#fffdf6;font-family:var(--sans)}
+.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.copy{position:absolute;left:64px;top:60px;bottom:60px}
+h1{font:750 64px/1.04 var(--sans)}.foot{color:inherit}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,13,20,.85) 0%,rgba(9,13,20,.6) 42%,rgba(9,13,20,0) 60%)}
+.copy{width:580px}.support{color:#ffcfa6}
+</style></head><body>
+<img class="art" src="social-preview-assets/art.jpg" alt=""><div class="shade"></div><div class="copy"><h1>AI Learning Resources</h1><p class="headline">This isn’t a dump of links.<br>It’s a path.</p><p class="support">From how AI works to building<br>your own AI-powered workflows</p><p class="foot">Conor Bronsdon &middot; Chain of Thought</p></div>
+</body></html>
