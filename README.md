@@ -131,6 +131,9 @@ AI tools hallucinate, leak data to providers, and confidently produce wrong answ
 - Always verify factual claims, especially numbers, citations, and dates
 - AI is a collaborator, not an authority — you own the output
 
+- **[An AI bibliography: a working DOI can lead to the wrong paper](https://blog.aeneia.pl/en/bibliografia-z-ai-doi-tytul-i-wlasciwy-material-en)** — Aeneia
+  How to check that an AI-generated citation points to the right paper and that the paper supports the claim.
+
 ### Podcast episodes
 
 - **[He Built an AI Coworker That Runs 90% of His Day](https://newsletter.chainofthought.show/p/he-named-his-ai-coworker-marvin-it?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Sterling Chin. A practitioner who stopped treating AI as a tool and started treating it like a junior employee. The clearest example of what daily AI integration looks like.
@@ -205,6 +208,9 @@ Hands-on. Install tools, build workflows, connect AI to your actual work. This s
 
 - **[MARVIN template](https://github.com/SterlingChin/marvin-template)** — Sterling Chin
   An "AI chief of staff" template built on Claude Code: session continuity, goal tracking, daily briefings, and integrations (Google Workspace, Slack, Linear, and more), extensible with commands, agents, and skills. Good example of what's possible once you're comfortable with the basics.
+
+- **[Should recovery resend an action the external service may already have accepted?](https://nickfast2025.github.io/ai-agent-recovery-bulletin/editions/001/index.en.html#Q014)** — AI Agent Recovery Bulletin
+  A short case on why resending an interrupted tool call can repeat the action, drawn from two public GitHub issues.
 
 ### MCP (Model Context Protocol)
 
