@@ -1,0 +1,47 @@
+name: Suggest a resource
+description: Suggest a course, article, video, book or exercise for the path. Authors are welcome to submit their own.
+title: "Resource: "
+body:
+  - type: markdown
+    attributes:
+      value: One resource per issue, please. The listing rules are in [CONTRIBUTING.md](https://github.com/conorbronsdon/ai-learning-resources/blob/main/CONTRIBUTING.md).
+  - type: input
+    id: link
+    attributes:
+      label: Title and link
+      description: Link to the resource itself, not to a page that lists it. No affiliate or referral links.
+      placeholder: Example Guide, https://example.com/guide
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      description: Where in the path would someone need it?
+      options:
+        - "Prerequisites"
+        - "Structured courses"
+        - "Stage 1: Understand How AI Works"
+        - "Stage 2: Start Using AI Effectively"
+        - "Stage 3: Evaluate What AI Produces"
+        - "Stage 4: Build with AI Coding Tools"
+        - "Stage 5: Think Strategically About AI"
+        - "Keep learning"
+        - "Not sure"
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: Say plainly what someone will learn from it. If it costs money, say that too.
+      placeholder: Shows how to check an AI answer against its sources, using three worked examples.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Your connection to it
+      description: For example "I wrote it", "I work there", "I was asked to submit it" or "none". A connection doesn't count against a resource.
+    validations:
+      required: true
