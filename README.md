@@ -206,7 +206,7 @@ Hands-on. Install tools, build workflows, connect AI to your actual work. This s
 - **[MARVIN template](https://github.com/SterlingChin/marvin-template)** — Sterling Chin
   An "AI chief of staff" template built on Claude Code: session continuity, goal tracking, daily briefings, and integrations (Google Workspace, Slack, Linear, and more), extensible with commands, agents, and skills. Good example of what's possible once you're comfortable with the basics.
 
-- **[Should an agent retry when a tool disconnects?](https://nickfast2025.github.io/ai-agent-recovery-bulletin/editions/001/index.en.html#Q014)** — AI Agent Recovery Bulletin
+- **[Should recovery resend an action the external service may already have accepted?](https://nickfast2025.github.io/ai-agent-recovery-bulletin/editions/001/index.en.html#Q014)** — AI Agent Recovery Bulletin
   A short case on why resending an interrupted tool call can repeat the action, drawn from two public bug reports.
 
 ### MCP (Model Context Protocol)
