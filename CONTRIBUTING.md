@@ -8,6 +8,7 @@ Suggestions are welcome from anyone, including the people who made the resource.
 2. **A clear fit with one stage of the path.** Ask what someone at that stage is trying to learn, and whether this teaches it.
 3. **A plain one-line description** of what they'll learn. If it costs money, say so.
 4. **Your connection to it.** "I wrote it", "I work there" and "none" are all fine answers. We ask so whoever reviews it knows who is recommending it.
+5. **A star on this repo** from the account that submits it. A check looks for it and adds a `needs-star` label if it's missing. The label comes off by itself once you star. Fixes and other changes don't need one.
 
 The path is in English, so please link an English version if the resource has more than one.
 
@@ -22,7 +23,7 @@ A listing can be edited for length, moved to a better stage, or removed if its l
 
 ## How to submit
 
-**Open an issue.** The [resource suggestion form](https://github.com/conorbronsdon/ai-learning-resources/issues/new?template=suggest-a-resource.yml) asks for the four things above. One resource per issue.
+**Open an issue.** The [resource suggestion form](https://github.com/conorbronsdon/ai-learning-resources/issues/new?template=suggest-a-resource.yml) asks for the first four. One resource per issue.
 
 **Or open a PR.** Add the entry to the right stage in `README.md`:
 
