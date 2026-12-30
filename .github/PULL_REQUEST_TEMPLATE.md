@@ -1,4 +1,4 @@
-<!-- Adding a resource? Fill in these four lines. For any other change, delete them and say what you changed and why. -->
+<!-- Adding a resource? Star this repo first (a check looks for it), then fill in these four lines. For any other change, delete them and say what you changed and why. -->
 
 - **Title and link:**
 - **Stage:**

@@ -16,7 +16,7 @@ A community learning path from zero to building your own AI-powered workflows, a
 
 Start at Stage 1 and work forward, or jump to wherever you are.
 
-Anyone can add to the path, including the people who make the resources. [Suggest a resource](https://github.com/conorbronsdon/ai-learning-resources/issues/new?template=suggest-a-resource.yml) or open a PR. [CONTRIBUTING.md](CONTRIBUTING.md) lists the four things a submission needs.
+Anyone can add to the path, including the people who make the resources. [Suggest a resource](https://github.com/conorbronsdon/ai-learning-resources/issues/new?template=suggest-a-resource.yml) or open a PR. [CONTRIBUTING.md](CONTRIBUTING.md) lists the five things a submission needs.
 
 ✅ = tested: the maintainer has read, watched or worked through it and recommends it. No mark means that hasn't been confirmed, not that something is wrong with the resource. Chain of Thought links are the maintainer's own podcast and newsletter.
 
@@ -301,7 +301,7 @@ Know something that would help someone at one of these stages? Send it in:
 1. [Fill in the suggestion form](https://github.com/conorbronsdon/ai-learning-resources/issues/new?template=suggest-a-resource.yml)
 2. Or open a PR that adds one entry to the right stage
 
-A submission needs a working link, a clear fit with one stage, a plain one-line description, and a note on your connection to the resource. The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+A submission needs a working link, a clear fit with one stage, a plain one-line description, a note on your connection to the resource, and a star on this repo. The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
