@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/social-preview.jpg" alt="AI Learning Resources, with Learning built from trail stones beside a lantern-lit path up to a cabin" width="800">
+
 # AI Learning Resources
 
 A community learning path from zero to building your own AI-powered workflows, apps, and agents.
