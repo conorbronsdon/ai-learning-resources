@@ -125,6 +125,10 @@ Don't overthink the choice. Pick one and start using it daily. You'll develop pr
 - **[Christmas Family Photo Prompts](https://nanoprompts.org/use-cases/portrait-artistic-photography/christmas-family-photo-prompts)** — NanoPrompts
   A worked example of briefing an image tool: set the people, positions, crop and light, check the result, then change one thing at a time. The theme is seasonal, but the method works for other pictures.
 
+- **[How to run an LLM on your laptop](https://www.technologyreview.com/2025/07/17/1120391/how-to-run-an-llm-on-your-laptop/)** — Grace Huckins (MIT Technology Review)
+  Why you might run an open model on your own computer, how much memory it takes (roughly 1 GB per billion parameters), and what small models get wrong. From July 2025, so choose a newer model than the ones it names.
+  *Then try it without the command line: [Get started with LM Studio](https://lmstudio.ai/docs/app/basics) (free app, 16 GB of memory recommended) covers downloading a first model and chatting with it.*
+
 ### Know the limits
 
 AI tools hallucinate, leak data to providers, and confidently produce wrong answers as they seek to predict the right response. Before relying on them:
@@ -224,6 +228,9 @@ Hands-on. Install tools, build workflows, connect AI to your actual work. This s
 
 - **[MCP Architecture & Concepts](https://modelcontextprotocol.io/docs/learn/architecture)** — MCP team
   Core concepts: resources, tools, prompts, transports, client-server architecture.
+
+- **[The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)** — Simon Willison
+  How hidden instructions in a web page or email can make your agent leak private data, with examples from real products. Read it before you connect a server to anything private: it gives you a three-part check for which combinations of tools are risky.
 
 - **[Official MCP Servers](https://github.com/modelcontextprotocol/servers)** — MCP team
   The small set of reference servers maintained by the MCP steering group; for everything else, the repo points to the [MCP Registry](https://registry.modelcontextprotocol.io/). Browse to see what MCP servers look like in practice.
