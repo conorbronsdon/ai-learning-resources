@@ -1,6 +1,7 @@
 name: Suggest a resource
 description: Suggest a course, article, video, book or exercise for the path. Authors are welcome to submit their own.
 title: "Resource: "
+labels: ["question"]
 body:
   - type: markdown
     attributes:
