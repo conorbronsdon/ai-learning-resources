@@ -181,7 +181,7 @@ AI output can't be checked with a simple pass/fail test: the same input can give
 
 ### Before you move on
 
-Collect ten outputs from an AI task you repeat. Mark each one pass or fail, write a sentence on why, then group the failures by cause. That is a small error analysis, and the biggest group is what to fix first.
+Collect ten outputs from an AI task you repeat. Mark each one pass or fail, write a sentence on why, then group the failures by cause. That is a small error analysis, and the biggest group is usually what to fix first. Move a rarer failure ahead of it if that one does more harm.
 
 ## Stage 4: Build with AI Coding Tools
 
