@@ -59,17 +59,19 @@ jobs:
             local count
             if [ "$2" = true ]; then
               # Entries in added README.md lines that no removed line already had: a list item that
-              # opens with a link, or a link in a table's first column. In-page links don't count.
+              # opens with a link, or a link in a table's first column. In-page links and
+              # code blocks don't count.
               # An edited or moved entry keeps its name or its link.
               count=$(gh api --paginate "repos/$REPO/pulls/$1/files?per_page=100" --jq '
                 def entries($sign): map(select(startswith($sign)) | .[1:]
-                  | capture("^\\s*(\\|[^|]*?|[-*+]\\s+[^\\w\\[]*)\\[(?<name>[^\\]]+)\\](\\((?<link>[^)]+)\\)|\\[[^\\]]*\\])")?
-                  | select((.link // "") | startswith("#") | not));
+                  | capture("^\\s*(\\|[^|]*?|[-*+]\\s+[^\\w\\[]*)\\[(?<name>[^\\]]+)\\]\\((?<link>[^)]+)\\)")?
+                  | select(.link | startswith("#") | not));
                 .[] | select(.filename == "README.md")
-                | (.patch // error("GitHub sent no diff for README.md, check this PR by hand")) | split("\n")
+                | (.patch // error("GitHub sent no diff for README.md, check this PR by hand"))
+                | gsub("(?s)\\n[+ ][ \\t]*```.*?\\n[+ ][ \\t]*```"; "") | split("\n")
                 | entries("-") as $old
                 | entries("+") | map(select(. as $new
-                    | $old | any(.name == $new.name or (.link != null and .link == $new.link)) | not)) | length') || exit 1
+                    | $old | any(.name == $new.name or .link == $new.link) | not)) | length') || exit 1
               [ "${count:-0}" -gt 0 ]
             else
               count=$(gh api "repos/$REPO/issues/$1" --jq '
