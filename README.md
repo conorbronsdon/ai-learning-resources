@@ -15,7 +15,6 @@ A community learning path from zero to building your own AI-powered workflows, a
 
 ---
 
-
 Start at Stage 1 and work forward, or jump to wherever you are.
 
 Anyone can add to the path, including the people who make the resources. [Suggest a resource](https://github.com/conorbronsdon/ai-learning-resources/issues/new?template=suggest-a-resource.yml) or open a PR. [CONTRIBUTING.md](CONTRIBUTING.md) lists the five things a submission needs.
@@ -46,7 +45,7 @@ If you'd rather follow a full curriculum than work through the stages, start wit
 | Course | Provider | Format | Level |
 |--------|----------|--------|-------|
 | [Anthropic Academy](https://anthropic.skilljar.com/) | Anthropic | Self-paced, free | Beginner → Advanced |
-| [OpenAI Academy](https://academy.openai.com/) | OpenAI | Self-paced, free | Beginner |
+| [OpenAI Academy](https://academy.openai.com/) | OpenAI | Self-paced, free | Beginner → Advanced |
 | [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) | Microsoft | 21 lessons, Python/TS | Beginner → Intermediate |
 | [AI for Beginners](https://github.com/microsoft/AI-For-Beginners) | Microsoft | 12-week curriculum | Beginner |
 | [LLM Course](https://github.com/mlabonne/llm-course) | Maxime Labonne | Colab notebooks | Intermediate → Advanced |
@@ -81,13 +80,17 @@ You don't need a CS degree. You need mental models for what's happening under th
   Written in 2015, pre-LLM, but still the best accessible piece on why AI matters at civilizational scale. Good for the "why should I care" framing.
 
 - **[GenAI Handbook](https://genai-handbook.github.io/)** — William Brown
-  Curated roadmap organizing the best scattered resources into 9 structured sections. Good if you want a self-directed syllabus.
+  Curated roadmap organizing the best scattered resources into 9 structured sections. Good if you want a self-directed syllabus. Written in June 2024 for readers with some coding experience and high-school math.
 
 ### Podcast episodes
 
 Episodes from [Chain of Thought](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources) that help build your mental model:
 
 - **[Beyond Transformers](https://chainofthought.show/podcast/43-beyond-transformers-how-liquid-ai-is-rethinking-llm-architecture-maxime-labonne/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Maxime Labonne. Model architectures beyond the transformer — what comes next.
+
+### Before you move on
+
+Explain to someone, in your own words, what pretraining and finetuning each do, and why a chatbot can state something false with complete confidence. If you get stuck, go back to the part you couldn't explain.
 
 ## Stage 2: Start Using AI Effectively
 
@@ -100,29 +103,26 @@ There are many AI tools, and more launching every week. The main ones worth know
 - **Claude** (Anthropic) — strong at writing, analysis, and long documents (my personal favorite as of 2026)
 - **Gemini** (Google) — integrated with Google Workspace
 - **Perplexity** — AI-powered search with citations
-- **Claude Code / Codex / Cursor / Windsurf** — AI coding tools (see Stage 4)
+- **Claude Code / Codex / Cursor / Devin Desktop** (formerly Windsurf) — AI coding tools (see Stage 4)
 
 Don't overthink the choice. Pick one and start using it daily. You'll develop preferences fast.
 
 ### Start here
 
-- **[The Practical Guide to Using AI to Do Stuff](https://www.oneusefulthing.org/p/the-practical-guide-to-using-ai-to)** — Ethan Mollick
-  The canonical "OK I have ChatGPT, now what?" post. Covers writing, analysis, images, code, and when AI fails. Regularly updated.
+- **[An Opinionated Guide to Which AI to Use to Do Stuff](https://www.oneusefulthing.org/p/an-opinionated-guide-to-which-ai-b22)** — Ethan Mollick
+  Which AI to pick, when a free chatbot is enough, and how to hand an agent a real task without giving it more access than it needs. This is the Summer 2026 edition. He writes a new one every few months, so check [his archive](https://www.oneusefulthing.org/archive) for a later version.
   *Video alternative: [AI's Productivity Paradox — and What It Means for You](https://www.ted.com/talks/ethan_mollick_ai_s_productivity_paradox_and_what_it_means_for_you) (TED Talk, 12 min) — live demos of AI transforming productivity.*
 
 - **[How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw)** — Andrej Karpathy (2 hrs)
   A practical tour of his day-to-day LLM use: which tool for which job, settings worth changing, voice, search, and file workflows. The hands-on companion to his Stage 1 deep dive.
 
 - **[Co-Intelligence: Living and Working with AI](https://www.amazon.com/Co-Intelligence-Living-Working-Ethan-Mollick/dp/059371671X)** — Ethan Mollick (book)
-  Best single book for non-technical professionals. Four principles: always invite AI, be the human in the loop, treat it as a smart-but-alien collaborator, assume it's the worst AI you'll ever use.
+  Best single book for non-technical professionals. Four principles: always invite AI, be the human in the loop, treat it as a smart-but-alien collaborator, assume it's the worst AI you'll ever use. Published in 2024, when using AI mostly meant chatbots. His October 2026 follow-up, [Co-Existence](https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/), covers working with AI that is sometimes better than you.
 
 ### Go deeper
 
-- **[An Opinionated Guide to Using AI Right Now](https://www.oneusefulthing.org/p/an-opinionated-guide-to-using-ai)** — Ethan Mollick
-  More recent, more opinionated. Recommends specific tools for specific tasks. Good for decision-makers.
-
 - **Prompt engineering references** — Useful as reference material, but don't over-invest here. Modern tools handle most prompting complexity for you. If you want to go deep: [Anthropic's guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), [Anthropic's interactive tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) (free, hands-on), or [DAIR.AI's Prompt Engineering Guide](https://www.promptingguide.ai/) (comprehensive reference).
-  *Video alternative: [Prompt Engineering Tutorial](https://www.youtube.com/watch?v=_ZvnD73m40o) (freeCodeCamp, ~1 hr)*
+  *Video alternative: [Prompt Engineering Tutorial](https://www.youtube.com/watch?v=_ZvnD73m40o) (freeCodeCamp, 42 min)*
 
 - **[Christmas Family Photo Prompts](https://nanoprompts.org/use-cases/portrait-artistic-photography/christmas-family-photo-prompts)** — NanoPrompts
   A worked example of briefing an image tool: set the people, positions, crop and light, check the result, then change one thing at a time. The theme is seasonal, but the method works for other pictures.
@@ -133,14 +133,20 @@ AI tools hallucinate, leak data to providers, and confidently produce wrong answ
 - Never paste sensitive/proprietary data into a tool without understanding its data policy
 - Always verify factual claims, especially numbers, citations, and dates
 - AI is a collaborator, not an authority — you own the output
+- If a tool can act for you, keep approval on for anything that sends, spends or deletes. An agent that reads your email or the web can be tricked by instructions hidden in what it reads (prompt injection)
+
+To practice checking citations:
 
 - **[An AI bibliography: a working DOI can lead to the wrong paper](https://blog.aeneia.pl/en/bibliografia-z-ai-doi-tytul-i-wlasciwy-material-en)** — Aeneia
   How to check that an AI-generated citation points to the right paper and that the paper supports the claim.
 
 ### Podcast episodes
 
-- **[He Built an AI Coworker That Runs 90% of His Day](https://newsletter.chainofthought.show/p/he-named-his-ai-coworker-marvin-it?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Sterling Chin. A practitioner who stopped treating AI as a tool and started treating it like a junior employee. The clearest example of what daily AI integration looks like.
+- **[He Named His AI Coworker MARVIN. It Runs 90% of His Day.](https://newsletter.chainofthought.show/p/he-named-his-ai-coworker-marvin-it?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Sterling Chin. A practitioner who stopped treating AI as a tool and started treating it like a junior employee. The clearest example of what daily AI integration looks like.
 
+### Before you move on
+
+Give an AI tool one real task from your week. Check every factual claim in what comes back, and write down what it got wrong and how you caught it.
 
 ## Stage 3: Evaluate What AI Produces
 
@@ -175,9 +181,13 @@ AI output can't be checked with a simple pass/fail test: the same input can give
 - **[Explaining Eval Engineering](https://chainofthought.show/podcast/46-explaining-eval-engineering-galileos-vikram-chatterji/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Vikram Chatterji (Galileo). Treating evals as ongoing engineering work, and who writes them.
 - **[Every AI Agent Has an Evaluation Gap](https://chainofthought.show/podcast/57-every-ai-agent-has-an-evaluation-gap-alex-ratner-snorkel-ai/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Alex Ratner (Snorkel AI). Why AI capabilities are outrunning our ability to measure them, and where benchmarks fit.
 
+### Before you move on
+
+Collect ten outputs from an AI task you repeat. Mark each one pass or fail, write a sentence on why, then group the failures by cause. That is a small error analysis, and the biggest group is usually what to fix first. Move a rarer failure ahead of it if that one does more harm.
+
 ## Stage 4: Build with AI Coding Tools
 
-Hands-on. Install tools, build workflows, connect AI to your actual work. This section focuses on Claude Code and MCP, but the patterns apply to Cursor, Windsurf, Cline, and other AI coding tools too.
+Hands-on. Install tools, build workflows, connect AI to your actual work. This section focuses on Claude Code and MCP, but the patterns apply to Codex, Cursor, Devin Desktop (formerly Windsurf), Cline, and other AI coding tools too.
 
 ### Claude Code
 
@@ -188,14 +198,14 @@ Hands-on. Install tools, build workflows, connect AI to your actual work. This s
 - **[Claude Code Quickstart](https://code.claude.com/docs/en/quickstart)** — Anthropic
   Walk through your first task: explore a codebase, make changes, commit.
 
+- **[Claude Code 101](https://anthropic.skilljar.com/claude-code-101)** — Anthropic Academy
+  Free beginner course, from installation and a first prompt through CLAUDE.md, subagents, skills, MCP and hooks. Needs a paid Claude plan or an API key.
+
 - **[Claude Code Best Practices](https://code.claude.com/docs/en/best-practices)** — Anthropic
   Patterns for getting the most from Claude Code — CLAUDE.md setup, workflow patterns, sub-agents.
 
 - **[Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action)** — Anthropic Academy
-  Free official course with certificate. Teaches building, configuring, and sharing Skills.
-
-- **[Anthropic Academy](https://anthropic.skilljar.com/)** — Anthropic
-  23 free self-paced courses as of October 2026, from Claude 101 and AI Fluency to Claude Code, MCP, agent skills and the API.
+  Free course for people who already use Claude Code for single prompts: steering long sessions, setting permissions and hooks, scheduling work, and checking what an unsupervised run did.
 
 - **[How Anthropic Teams Use Claude Code](https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf)** — Anthropic (PDF)
   Internal practices showing how Anthropic's own teams use Claude Code. Good for advanced patterns.
@@ -203,22 +213,10 @@ Hands-on. Install tools, build workflows, connect AI to your actual work. This s
 - **[Claude Code GitHub repo](https://github.com/anthropics/claude-code)** — Anthropic
   Public repo for the changelog, plugins, example settings and hooks (`examples/settings`, `examples/hooks`), and filing issues. The CLI itself isn't open source (the license is all rights reserved).
 
-- **[Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview)** — Anthropic
-  Build your own agents on the same tools and agent loop that power Claude Code, in Python or TypeScript. The natural next step once skills and MCP servers feel comfortable.
-
-- **[Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)** — Anthropic
-  The reference piece on agent design: when a simple workflow beats an agent, and the composable patterns (prompt chaining, routing, orchestration) that production systems actually use. Read this before building anything autonomous.
-
-- **[MARVIN template](https://github.com/SterlingChin/marvin-template)** — Sterling Chin
-  An "AI chief of staff" template built on Claude Code: session continuity, goal tracking, daily briefings, and integrations (Google Workspace, Slack, Linear, and more), extensible with commands, agents, and skills. Good example of what's possible once you're comfortable with the basics.
-
-- **[Should recovery resend an action the external service may already have accepted?](https://nickfast2025.github.io/ai-agent-recovery-bulletin/editions/001/index.en.html#Q014)** — AI Agent Recovery Bulletin
-  A short case on why resending an interrupted tool call can repeat the action, drawn from two public GitHub issues.
-
 ### MCP (Model Context Protocol)
 
-- **[What is MCP?](https://modelcontextprotocol.io/docs/getting-started/intro)** — Anthropic / MCP team
-  "USB-C port for AI." What MCP enables, why it matters, and who supports it (Claude, ChatGPT, VS Code, Cursor, Gemini).
+- **[What is MCP?](https://modelcontextprotocol.io/docs/getting-started/intro)** — MCP team
+  The docs compare it to "a USB-C port for AI applications." What MCP enables, why it matters, and who supports it (Claude, ChatGPT, VS Code, Cursor, Gemini).
   *Plain-English alternative: [What can MCP actually do?](https://chainofthought.show/ai-decoded/what-can-mcp-do/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources) (AI, decoded) — what MCP unlocks that a chatbot can't, from Block's rollout of MCP-connected agents.*
 
 - **[MCP Quickstart: Build a Server](https://modelcontextprotocol.io/docs/develop/build-server)** — MCP team
@@ -231,7 +229,21 @@ Hands-on. Install tools, build workflows, connect AI to your actual work. This s
   The small set of reference servers maintained by the MCP steering group; for everything else, the repo points to the [MCP Registry](https://registry.modelcontextprotocol.io/). Browse to see what MCP servers look like in practice.
 
 - **[awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers)** — wong2
-  Largest curated list of MCP servers by category. Good for discovering what's available.
+  A curated list of several hundred MCP servers. Good for discovering what's available.
+
+### Building agents
+
+- **[Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)** — Anthropic
+  The reference piece on agent design: when a simple workflow beats an agent, and the composable patterns (prompt chaining, routing, orchestration) that production systems actually use. Read this before building anything autonomous. It dates from December 2024, and Anthropic notes that much of the tooling it describes has changed since.
+
+- **[Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview)** — Anthropic
+  Build your own agents on the same tools and agent loop that power Claude Code, in Python or TypeScript. The natural next step once skills and MCP servers feel comfortable.
+
+- **[MARVIN template](https://github.com/SterlingChin/marvin-template)** — Sterling Chin
+  An "AI chief of staff" template built on Claude Code: session continuity, goal tracking, daily briefings, and integrations (Google Workspace, Slack, Linear, and more), extensible with commands, agents, and skills. Good example of what's possible once you're comfortable with the basics.
+
+- **[Should recovery resend an action the external service may already have accepted?](https://nickfast2025.github.io/ai-agent-recovery-bulletin/editions/001/index.en.html#Q014)** — AI Agent Recovery Bulletin
+  A short case on why resending an interrupted tool call can repeat the action, drawn from two public GitHub issues.
 
 ### What to build first
 
@@ -239,10 +251,11 @@ Once you have Claude Code installed, try these as starter projects. Don't have a
 
 1. **Add the [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) skill** to a project and run it on something you've written. Seeing Claude audit your own text is the fastest way to understand how skills work.
 2. **Write a CLAUDE.md file** for a project you're working on. Start with 3-5 instructions about how you want Claude to behave. Iterate from there.
-3. **Install an MCP server** (start with one from the [official servers repo](https://github.com/modelcontextprotocol/servers)) and use it in Claude Code. The jump from "Claude can read files" to "Claude can access my calendar" is when it clicks.
+3. **Install an MCP server** and use it in Claude Code. The [official reference servers](https://github.com/modelcontextprotocol/servers) are good for learning how one works. To connect a service you use, look in the [MCP Registry](https://registry.modelcontextprotocol.io/). The jump from "Claude can read files" to "Claude can access my calendar" is when it clicks.
 
 ### Skills & Tools
 
+- **[Introduction to agent skills](https://anthropic.skilljar.com/introduction-to-agent-skills)** — Anthropic Academy. Free course on building, configuring and sharing skills in Claude Code.
 - **[agentskills.io](https://agentskills.io)** — Portable skill format that works across 40+ AI coding tools.
 - **[AI Tools for Creators](https://github.com/conorbronsdon/ai-tools-for-creators)** — Community list of skills, MCP servers and creative tools for content creators and knowledge workers.
 
@@ -258,7 +271,7 @@ The hardest part isn't using AI — it's knowing what it changes about your work
 ### Start here
 
 - **[Situational Awareness: The Decade Ahead](https://situational-awareness.ai/)** — Leopold Aschenbrenner
-  The most cited strategic analysis of where AI is heading. Dense but essential for anyone making bets on AI's trajectory.
+  A long, detailed argument about where AI is heading and what it means for security and geopolitics. Written in June 2024, so check its predictions against what has happened since.
   *Video alternative: [Leopold Aschenbrenner on Dwarkesh Podcast](https://youtu.be/zdbVtZIn9IM) (~4.5 hrs) — the full conversation covering AGI timelines, trillion-dollar clusters, and national security implications.*
 
 - **[Co-Intelligence](https://www.amazon.com/Co-Intelligence-Living-Working-Ethan-Mollick/dp/059371671X)** — Ethan Mollick (book, also listed in Stage 2)
@@ -274,6 +287,10 @@ The hardest part isn't using AI — it's knowing what it changes about your work
 - **[From Demo to Defensibility](https://chainofthought.show/podcast/38-from-demo-to-defensibility-how-to-build-an-ai-business-that-lasts-aurimas-grici-nas/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Aurimas Griciūnas. Why most AI demos don't become real businesses, and what separates the ones that do.
 - **[How Block Deployed AI Agents to 12,000 Employees in 8 Weeks w/ MCP](https://chainofthought.show/podcast/48-how-block-deployed-ai-agents-to-12-000-employees-in-8-weeks-w-mcp-angie-jones/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Angie Jones. Concrete enterprise deployment with real numbers.
 - **[Architecting AI Agents: The Shift from Models to Systems](https://chainofthought.show/podcast/42-architecting-ai-agents-the-shift-from-models-to-systems-aishwarya-srinivasan/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=ai-learning-resources)** — Aishwarya Srinivasan. How to think about agents as systems, not just models.
+
+### Before you move on
+
+Pick one claim about how AI will change your field. Write down what evidence would prove it wrong, and set a date to check.
 
 ## Keep learning
 
@@ -304,6 +321,8 @@ Know something that would help someone at one of these stages? Send it in:
 2. Or open a PR that adds one entry to the right stage
 
 A submission needs a working link, a clear fit with one stage, a plain one-line description, a note on your connection to the resource, and a star on this repo. The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Not sure what to add? [These open issues](https://github.com/conorbronsdon/ai-learning-resources/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%2C%22good%20first%20issue%22) list the gaps we most want filled.
 
 ---
 

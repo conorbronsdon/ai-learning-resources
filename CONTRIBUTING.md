@@ -1,6 +1,6 @@
 # Contributing
 
-Suggestions are welcome from anyone, including the people who made the resource.
+Suggestions are welcome from anyone, including the people who made the resource. If you'd like to help but have nothing in mind, [these open issues](https://github.com/conorbronsdon/ai-learning-resources/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%2C%22good%20first%20issue%22) list the gaps we most want filled.
 
 ## What a listing needs
 
